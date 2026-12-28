@@ -1,6 +1,6 @@
 cask "bucket" do
-  version "0.6.0"
-  sha256 "3eb2177cfb8e6cc68f38e2fb48afdd28a9112b338a0d0db953b7970057b1209f"
+  version "0.6.1"
+  sha256 "9202e318e7ee8f6ea2cf1a55c7b988fed5683232c519dc83b86589e4f5692cc2"
 
   url "https://github.com/geheime/bucket/releases/download/v#{version}/Bucket-#{version}.zip"
   name "Bucket"
